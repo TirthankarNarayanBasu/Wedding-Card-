@@ -1,15 +1,15 @@
 # Wedding-Card-
 Sister Wedding Card
 
-#  Wedding Invitation Card
+# Wedding Invitation Card
 
-\<p align="center">
-&#x20; \<strong>A Beautiful Digital Wedding Invitation\</strong>
-\</p>
+**A Beautiful Digital Wedding Invitation Card**
 
-\<p align="center">   A traditional Bengali wedding invitation website created with HTML, CSS and JavaScript. \</p>
+A traditional Bengali wedding invitation website created with HTML, CSS and JavaScript.
 
-\<p align="center">   \<a href="[https://wedding-card-beige-eta.vercel.app/](https://wedding-card-beige-eta.vercel.app/)"> Live Demo\</a> •   \<a href="[https://github.com/TirthankarNarayanBasu/Wedding-Card-](https://github.com/TirthankarNarayanBasu/Wedding-Card-)"> GitHub Repository\</a> \</p>
+• [Live Demo](https://wedding-card-beige-eta.vercel.app/) 
+
+• [GitHub Repository](https://github.com/TirthankarNarayanBasu/Wedding-Card-)
 
 ---
 
