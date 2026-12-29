@@ -1,6 +1,5 @@
 // এখানে শুধু আপনার আসল তথ্য বসান
 const info = {
-  song: "Assests/a32rai.mp3",
   bridePhoto: "Assests/Saheli.jpeg", groomPhoto: "Assests/Tanuj.jpeg",
   aiburoDate: "৮ই ফাল্গুন, ১৪৩৩, রবিবার", aiburoDateEn: "21 February 2027, Sunday",
   holudDate: "৯ই ফাল্গুন, ১৪৩৩, সোমবার", holudDateEn: "22 February 2027, Monday",
@@ -48,7 +47,6 @@ door.onclick = () => {
 // ব্যাকগ্রাউন্ড মিউজিক
 const song = document.getElementById("song");
 const musicBtn = document.getElementById("musicBtn");
-song.src = info.song;
 const play = () => song.play().catch(error => console.error("গান চালানো যায়নি:", error));
 musicBtn.onclick = () => song.paused ? play() : song.pause();
 song.onplay = () => musicBtn.style.opacity = 1;
