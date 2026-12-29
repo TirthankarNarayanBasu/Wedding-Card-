@@ -2,8 +2,8 @@
 const info = {
   song: "song.mp3",
   bridePhoto: "bride.jpg", groomPhoto: "groom.jpg",
-  aiburoDate: "[তারিখ]", aiburoDateEn: "[Date]", aiburoTime: "[সময়]", aiburoPlace: "[স্থান]",
-  holudDate: "৯ই ফাল্গুন, ১৪৩৩, সোমবার", holudDateEn: "22 February 2027, Monday", holudPlace: "কন্যার বাড়ি, ৭২ নর্থ বাসুদেবপুর, বেলঘরিয়া, কলকাতা - ৭০০০৫৬",
+  aiburoDate: "৮ই ফাল্গুন, ১৪৩৩, রবিবার", aiburoDateEn: "21 February 2027, Sunday",
+  holudDate: "৯ই ফাল্গুন, ১৪৩৩, সোমবার", holudDateEn: "22 February 2027, Monday",
   weddingDate: "৯ই ফাল্গুন, ১৪৩৩, সোমবার", weddingDateEn: "22 February 2027, Monday", weddingTime: "সন্ধ্যা ৫টা ৩২ মিনিট গতে রাত্রি ১০টা ১১ মিনিটের মধ্যে",
   brideFather: "শ্রী সঞ্জয় চক্রবর্তী", brideMother: "শ্রীমতী বিজলী চক্রবর্তী", brideAddress: "৭২ নর্থ বাসুদেবপুর, বেলঘরিয়া, কলকাতা - ৭০০০৫৬",
   groomFather: "শ্রী তপন মৃধা", groomMother: "শ্রীমতী লিপিকা মৃধা", groomAddress: "সাহাপাড়া উত্তর কুসুম্বা, নরেন্দ্রপুর, কলকাতা - ৭০০১০৩",
@@ -14,11 +14,6 @@ const url = q => "https://www.google.com/maps/search/?api=1&query=" + encodeURIC
 const venue = info.venueName + " " + info.venueAddress;
 document.getElementById("map").href = url(venue);
 document.querySelectorAll("[data-map]").forEach(a => a.href = url(info[a.dataset.map]));
-if (!info.venueAddress.startsWith("[")) {
-  const f = document.getElementById("frame");
-  f.src = "https://maps.google.com/maps?output=embed&q=" + encodeURIComponent(venue);
-  f.hidden = false;
-}
 document.querySelectorAll("[data-photo]").forEach(img => {
   img.onload = () => img.previousElementSibling.remove();
   img.onerror = () => img.remove();
@@ -52,13 +47,11 @@ door.onclick = () => {
 // ব্যাকগ্রাউন্ড মিউজিক
 const song = document.getElementById("song");
 const musicBtn = document.getElementById("musicBtn");
-const noSong = () => document.getElementById("songStatus").textContent = "গানটি পাওয়া যায়নি। song.mp3 ফাইলটি একই ফোল্ডারে রাখুন।";
-song.onerror = noSong;
 song.src = info.song;
-song.onplay = () => musicBtn.textContent = "গান বন্ধ করুন";
-song.onpause = () => musicBtn.textContent = "গান চালান";
 const play = () => song.play().catch(() => {});
 musicBtn.onclick = () => song.paused ? play() : song.pause();
-// অটোপ্লে আটকে গেলে পেজে প্রথমবার ক্লিক করলে গান শুরু হবে
+song.onplay = () => musicBtn.style.opacity = 1;
+song.onpause = () => musicBtn.style.opacity = .5;
+// দরজায় প্রথমবার ছুঁলেই গান শুরু হবে
 play();
 document.addEventListener("click", e => { if (e.target !== musicBtn) play(); }, { once: true });
