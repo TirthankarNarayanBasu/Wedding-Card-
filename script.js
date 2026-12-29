@@ -1,7 +1,7 @@
 // এখানে শুধু আপনার আসল তথ্য বসান
 const info = {
-  song: "song.mp3",
-  bridePhoto: "bride.jpg", groomPhoto: "groom.jpg",
+  song: "Assests/a32rai.mp3",
+  bridePhoto: "Assests/Saheli.jpeg", groomPhoto: "Assests/Tanuj.jpeg",
   aiburoDate: "৮ই ফাল্গুন, ১৪৩৩, রবিবার", aiburoDateEn: "21 February 2027, Sunday",
   holudDate: "৯ই ফাল্গুন, ১৪৩৩, সোমবার", holudDateEn: "22 February 2027, Monday",
   weddingDate: "৯ই ফাল্গুন, ১৪৩৩, সোমবার", weddingDateEn: "22 February 2027, Monday", weddingTime: "সন্ধ্যা ৫টা ৩২ মিনিট গতে রাত্রি ১০টা ১১ মিনিটের মধ্যে",
@@ -41,6 +41,7 @@ document.body.style.overflow = "hidden";
 door.onclick = () => {
   door.classList.add("open");
   document.body.style.overflow = "";
+  play();
   setTimeout(() => door.remove(), 1700);
 };
 
@@ -48,10 +49,7 @@ door.onclick = () => {
 const song = document.getElementById("song");
 const musicBtn = document.getElementById("musicBtn");
 song.src = info.song;
-const play = () => song.play().catch(() => {});
+const play = () => song.play().catch(error => console.error("গান চালানো যায়নি:", error));
 musicBtn.onclick = () => song.paused ? play() : song.pause();
 song.onplay = () => musicBtn.style.opacity = 1;
 song.onpause = () => musicBtn.style.opacity = .5;
-// দরজায় প্রথমবার ছুঁলেই গান শুরু হবে
-play();
-document.addEventListener("click", e => { if (e.target !== musicBtn) play(); }, { once: true });
