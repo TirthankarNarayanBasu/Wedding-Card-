@@ -116,7 +116,11 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ---
 
-\<p align="center">
-&#x20; ⭐ If you like this project, consider giving it a star!
-\</p>
+<p align="center">
+  Made with ❤️ and lots of love for a special family occasion.
+</p>
+
+<p align="center">
+  ⭐ If you like this project, consider giving it a star!
+</p>
 
