@@ -7,7 +7,7 @@ Sister Wedding Card
 
 A traditional Bengali wedding invitation website created with HTML, CSS and JavaScript.
 
-• [Live Demo](https://wedding-card-beige-eta.vercel.app/) 
+• [Live Demo](https://wedding-card-kohl-iota.vercel.app/)
 
 • [GitHub Repository](https://github.com/TirthankarNarayanBasu/Wedding-Card-)
 
