@@ -30,7 +30,7 @@ It combines traditional Bengali wedding culture with a modern web design to crea
 -  **Responsive Design** – Designed for a smooth experience across different screen sizes.
 -  **Traditional Design** – Elegant Bengali typography and decorative Alpona-inspired elements.
 
-## 🛠️ Technologies Used
+## Tech Stack
 
 | Technology   | Purpose                                  |
 | ------------ | ---------------------------------------- |
